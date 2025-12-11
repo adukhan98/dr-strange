@@ -1,0 +1,8 @@
+{
+  "name": "Sorcerer's Hand",
+  "description": "A real-time Doctor Strange style gesture controller. Use your hands to conjure generative light constructs, customizable via Gemini AI.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
